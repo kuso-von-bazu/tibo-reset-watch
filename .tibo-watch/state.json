@@ -1,6 +1,10 @@
 {
   "baseline_at": "2026-10-08T06:14:55.807698+00:00",
-  "delivered": {},
+  "delivered": {
+    "2131494304573215049-ab9875a0263ea25d": {
+      "github": "2026-12-12T09:25:17.917938+00:00"
+    }
+  },
   "initialized": true,
   "last_success": "2026-12-11T17:59:37.500167+00:00",
   "source": "tracker",
